@@ -1,0 +1,28 @@
+# Build outputs and downloaded inputs
+/out/
+*.apk
+*.jar
+*.class
+*.dex
+.gradle/
+**/build/
+__pycache__/
+*.py[cod]
+
+# Local configuration and signing material
+local.properties
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Editor and OS files
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store

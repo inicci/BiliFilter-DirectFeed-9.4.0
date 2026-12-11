@@ -23,6 +23,8 @@ BiliFilter DirectFeed 直接在 B 站原生「首页推荐」和「竖屏 Story�
 
 ### 1. 安装两个应用
 
+三个 APK 可从 [v9.4.0 Release](https://github.com/inicci/BiliFilter-DirectFeed-9.4.0/releases/tag/v9.4.0) 下载。使用过滤功能只需安装下列两个配套应用；`00-Bilibili-Official-9.4.0.apk` 是可选的官方原版底包。完整配套功能需要 Android 8.0 及以上的 ARM64 设备。
+
 请确保你获取的两个 APK 来自同一套发布包（或由同一签名密钥自行编译）：
 
 1. 先安装规则应用：`01-BiliFilter-Rules-0.2.6.apk`（桌面图标名称：**B站过滤规则（共存）**）。
@@ -241,5 +243,5 @@ python .\work\coexist\direct-feed-r3\verify_native.py $stage --fixtures
 
 ## 免责声明与开源协议
 
-- 本项目仅供个人学习与技术研究使用，仓库内不包含也不分发哔哩哔哩官方客户端 APK；构建产物须由用户自行准备官方原版底包生成。
+- 本项目仅供个人学习与技术研究使用。源码仓库不包含 APK；官方 9.4.0 原版底包与两个配套 APK 通过 [Release](https://github.com/inicci/BiliFilter-DirectFeed-9.4.0/releases/tag/v9.4.0) 提供。自行构建时需准备官方原版底包。
 - 本项目采用 [MIT 协议](https://www.google.com/search?q=LICENSE) 开源。
